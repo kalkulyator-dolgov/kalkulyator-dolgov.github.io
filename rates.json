@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28T12:56Z",
+"updated": "2026-11-29T13:19Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 318,
@@ -119,7 +119,7 @@
 "name": "Старт",
 "kind": "deposit",
 "term": 6,
-"rate": 14.59,
+"rate": 14.58,
 "cap": true,
 "online": true,
 "flex": false
@@ -199,7 +199,7 @@
 "name": "Новые деньги",
 "kind": "deposit",
 "term": 6,
-"rate": 14.49,
+"rate": 14.48,
 "cap": true,
 "online": true,
 "flex": false
@@ -245,16 +245,6 @@
 "flex": false
 },
 {
-"bank": "ТКБ Банк",
-"name": "Хит",
-"kind": "deposit",
-"term": 6,
-"rate": 14.31,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Банк ПСБ",
 "name": "Мой доход",
 "kind": "deposit",
@@ -285,11 +275,11 @@
 "flex": true
 },
 {
-"bank": "Т-Банк",
-"name": "СмартВклад",
+"bank": "ТКБ Банк",
+"name": "Хит",
 "kind": "deposit",
-"term": 3,
-"rate": 14.24,
+"term": 6,
+"rate": 14.22,
 "cap": true,
 "online": true,
 "flex": true
@@ -325,6 +315,16 @@
 "flex": false
 },
 {
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 3,
+"rate": 14.12,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Банк ПСБ",
 "name": "Вклад в Победу",
 "kind": "deposit",
@@ -340,16 +340,6 @@
 "kind": "deposit",
 "term": 12,
 "rate": 14.1,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "ТКБ Банк",
-"name": "Хит",
-"kind": "deposit",
-"term": 3,
-"rate": 14.04,
 "cap": true,
 "online": true,
 "flex": true
@@ -453,6 +443,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "ТКБ Банк",
+"name": "Хит",
+"kind": "deposit",
+"term": 3,
+"rate": 13.95,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "Банк Уралсиб",
@@ -769,7 +769,7 @@
 "name": "Фаворит",
 "kind": "deposit",
 "term": 6,
-"rate": 13.52,
+"rate": 13.53,
 "cap": true,
 "online": true,
 "flex": false
@@ -1135,26 +1135,6 @@
 "flex": false
 },
 {
-"bank": "Фора-Банк",
-"name": "Фора-Хит",
-"kind": "deposit",
-"term": 3,
-"rate": 13.26,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Пенсионный",
-"kind": "deposit",
-"term": 3,
-"rate": 13.26,
-"cap": true,
-"online": false,
-"flex": true
-},
-{
 "bank": "КАМКОМБАНК",
 "name": "Накопительный",
 "kind": "accumulative",
@@ -1275,6 +1255,26 @@
 "flex": true
 },
 {
+"bank": "Фора-Банк",
+"name": "Фора-Хит",
+"kind": "deposit",
+"term": 3,
+"rate": 13.15,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Пенсионный",
+"kind": "deposit",
+"term": 3,
+"rate": 13.15,
+"cap": true,
+"online": false,
+"flex": true
+},
+{
 "bank": "Альфа-Банк",
 "name": "Альфа-Вклад Пенсионный",
 "kind": "deposit",
@@ -1296,17 +1296,17 @@
 },
 {
 "bank": "Альфа-Банк",
-"name": "Альфа-Вклад Пенсионный",
+"name": "Альфа-Вклад. Максимальный",
 "kind": "deposit",
 "term": 24,
-"rate": 13.1,
+"rate": 13.11,
 "cap": true,
 "online": true,
 "flex": false
 },
 {
 "bank": "Альфа-Банк",
-"name": "Альфа-Вклад. Максимальный",
+"name": "Альфа-Вклад Пенсионный",
 "kind": "deposit",
 "term": 24,
 "rate": 13.1,
@@ -1380,16 +1380,6 @@
 "kind": "deposit",
 "term": 6,
 "rate": 13.04,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
-"bank": "Ozon Банк",
-"name": "Срочный",
-"kind": "deposit",
-"term": 12,
-"rate": 13.01,
 "cap": true,
 "online": true,
 "flex": false
@@ -1512,6 +1502,16 @@
 "rate": 13.0,
 "cap": false,
 "online": false,
+"flex": false
+},
+{
+"bank": "Ozon Банк",
+"name": "Срочный",
+"kind": "deposit",
+"term": 12,
+"rate": 12.97,
+"cap": true,
+"online": true,
 "flex": false
 },
 {
@@ -1715,16 +1715,6 @@
 "flex": true
 },
 {
-"bank": "Цифра банк",
-"name": "Цифра вклад",
-"kind": "deposit",
-"term": 12,
-"rate": 12.63,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
 "bank": "БКС Банк",
 "name": "Выгодный",
 "kind": "deposit",
@@ -1763,6 +1753,16 @@
 "cap": false,
 "online": true,
 "flex": true
+},
+{
+"bank": "Цифра банк",
+"name": "Цифра вклад",
+"kind": "deposit",
+"term": 12,
+"rate": 12.6,
+"cap": true,
+"online": true,
+"flex": false
 },
 {
 "bank": "Альфа-Банк",
@@ -1929,7 +1929,7 @@
 "name": "СмартВклад",
 "kind": "deposit",
 "term": 12,
-"rate": 12.48,
+"rate": 12.46,
 "cap": true,
 "online": true,
 "flex": true
@@ -2209,7 +2209,7 @@
 "name": "Моя копилка",
 "kind": "deposit",
 "term": 6,
-"rate": 11.99,
+"rate": 11.92,
 "cap": true,
 "online": true,
 "flex": true
@@ -2385,8 +2385,8 @@
 "flex": true
 },
 {
-"bank": "Банк ПСБ",
-"name": "Мои возможности",
+"bank": "НОВИКОМ",
+"name": "Рост",
 "kind": "deposit",
 "term": 6,
 "rate": 11.46,
@@ -2395,11 +2395,11 @@
 "flex": true
 },
 {
-"bank": "НОВИКОМ",
-"name": "Рост",
+"bank": "Банк ПСБ",
+"name": "Мои возможности",
 "kind": "deposit",
 "term": 6,
-"rate": 11.46,
+"rate": 11.4,
 "cap": true,
 "online": true,
 "flex": true
@@ -2555,16 +2555,6 @@
 "flex": false
 },
 {
-"bank": "НОВИКОМ",
-"name": "Комфорт молодежный онлайн",
-"kind": "deposit",
-"term": 6,
-"rate": 10.94,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Локо-Банк",
 "name": "Новые деньги",
 "kind": "deposit",
@@ -2573,6 +2563,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "НОВИКОМ",
+"name": "Комфорт молодежный онлайн",
+"kind": "deposit",
+"term": 6,
+"rate": 10.88,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "Локо-Банк",
@@ -2599,7 +2599,7 @@
 "name": "Рост",
 "kind": "deposit",
 "term": 12,
-"rate": 10.69,
+"rate": 10.66,
 "cap": true,
 "online": true,
 "flex": true
@@ -2709,20 +2709,10 @@
 "name": "Ежемесячный доход",
 "kind": "deposit",
 "term": 12,
-"rate": 10.47,
+"rate": 10.44,
 "cap": true,
 "online": true,
 "flex": false
-},
-{
-"bank": "НОВИКОМ",
-"name": "Комфорт",
-"kind": "deposit",
-"term": 6,
-"rate": 10.42,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "Кредит Европа Банк (Россия)",
@@ -2740,6 +2730,16 @@
 "kind": "deposit",
 "term": 24,
 "rate": 10.4,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "НОВИКОМ",
+"name": "Комфорт",
+"kind": "deposit",
+"term": 6,
+"rate": 10.36,
 "cap": true,
 "online": true,
 "flex": true
@@ -3119,7 +3119,7 @@
 "name": "Фаворит",
 "kind": "deposit",
 "term": 12,
-"rate": 7.93,
+"rate": 7.9,
 "cap": true,
 "online": true,
 "flex": false
@@ -3139,7 +3139,7 @@
 "name": "Фора-Хит",
 "kind": "deposit",
 "term": 12,
-"rate": 7.76,
+"rate": 7.74,
 "cap": true,
 "online": true,
 "flex": true
@@ -3149,7 +3149,7 @@
 "name": "Пенсионный",
 "kind": "deposit",
 "term": 12,
-"rate": 7.76,
+"rate": 7.74,
 "cap": true,
 "online": false,
 "flex": true
