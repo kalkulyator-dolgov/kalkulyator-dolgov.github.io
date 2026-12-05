@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-04T05:10Z",
+"updated": "2026-12-05T13:16Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 311,
+"count": 312,
 "offers": [
 {
 "bank": "Банк ПСБ",
@@ -11,6 +11,16 @@
 "term": 0,
 "rate": 16.0,
 "cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Яндекс Банк",
+"name": "Сейв (накопительный)",
+"kind": "accumulative",
+"term": 0,
+"rate": 15.5,
+"cap": false,
 "online": true,
 "flex": true
 },
@@ -85,12 +95,12 @@
 "flex": false
 },
 {
-"bank": "Яндекс Банк",
-"name": "Сейв (накопительный)",
+"bank": "Локо-Банк",
+"name": "Локо-Счет Плюс (на минимальный остаток)",
 "kind": "accumulative",
 "term": 0,
 "rate": 15.0,
-"cap": false,
+"cap": true,
 "online": true,
 "flex": true
 },
@@ -463,6 +473,26 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "ВТБ",
+"name": "ВТБ Вклад",
+"kind": "deposit",
+"term": 3,
+"rate": 13.9,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "ВТБ",
+"name": "ВТБ Вклад",
+"kind": "deposit",
+"term": 6,
+"rate": 13.9,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "Банк Уралсиб",
@@ -868,16 +898,6 @@
 "bank": "ВТБ",
 "name": "ВТБ Вклад",
 "kind": "deposit",
-"term": 3,
-"rate": 13.5,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "ВТБ",
-"name": "ВТБ Вклад",
-"kind": "deposit",
 "term": 12,
 "rate": 13.5,
 "cap": true,
@@ -1062,16 +1082,6 @@
 "rate": 13.35,
 "cap": false,
 "online": false,
-"flex": true
-},
-{
-"bank": "ВТБ",
-"name": "ВТБ Вклад",
-"kind": "deposit",
-"term": 6,
-"rate": 13.3,
-"cap": true,
-"online": true,
 "flex": true
 },
 {
