@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-06T13:23Z",
+"updated": "2026-12-07T15:10Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 312,
@@ -15,12 +15,32 @@
 "flex": true
 },
 {
+"bank": "ДОМ.РФ Банк",
+"name": "Активный процент",
+"kind": "deposit",
+"term": 3,
+"rate": 16.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Яндекс Банк",
 "name": "Сейв (накопительный)",
 "kind": "accumulative",
 "term": 0,
 "rate": 15.5,
 "cap": false,
+"online": true,
+"flex": true
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Счет Плюс (на минимальный остаток)",
+"kind": "accumulative",
+"term": 0,
+"rate": 15.15,
+"cap": true,
 "online": true,
 "flex": true
 },
@@ -95,16 +115,6 @@
 "flex": false
 },
 {
-"bank": "Локо-Банк",
-"name": "Локо-Счет Плюс (на минимальный остаток)",
-"kind": "accumulative",
-"term": 0,
-"rate": 15.0,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Яндекс Банк",
 "name": "Сейв (вклад)",
 "kind": "deposit",
@@ -123,6 +133,16 @@
 "cap": true,
 "online": true,
 "flex": false
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Счет Плюс (на ежедневный остаток)",
+"kind": "accumulative",
+"term": 0,
+"rate": 14.75,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "Вайлдберриз Банк",
@@ -177,16 +197,6 @@
 {
 "bank": "Вайлдберриз Банк",
 "name": "Оптимальный",
-"kind": "deposit",
-"term": 3,
-"rate": 14.5,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "ДОМ.РФ Банк",
-"name": "Активный процент",
 "kind": "deposit",
 "term": 3,
 "rate": 14.5,
@@ -255,6 +265,16 @@
 "flex": false
 },
 {
+"bank": "ДОМ.РФ Банк",
+"name": "Активный процент",
+"kind": "deposit",
+"term": 6,
+"rate": 14.4,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "ТКБ Банк",
 "name": "Хит",
 "kind": "deposit",
@@ -285,16 +305,6 @@
 "flex": false
 },
 {
-"bank": "Локо-Банк",
-"name": "Локо-Счет Плюс (на ежедневный остаток)",
-"kind": "accumulative",
-"term": 0,
-"rate": 14.25,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Т-Банк",
 "name": "СмартВклад",
 "kind": "deposit",
@@ -313,16 +323,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "ДОМ.РФ Банк",
-"name": "Активный процент",
-"kind": "deposit",
-"term": 6,
-"rate": 14.2,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "НОВИКОМ",
@@ -495,6 +495,16 @@
 "flex": true
 },
 {
+"bank": "Локо-Банк",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 6,
+"rate": 13.9,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Банк Уралсиб",
 "name": "Доход",
 "kind": "deposit",
@@ -576,7 +586,7 @@
 },
 {
 "bank": "Локо-Банк",
-"name": "Новые деньги",
+"name": "Локо-Вклад Промо",
 "kind": "deposit",
 "term": 6,
 "rate": 13.8,
@@ -716,7 +726,7 @@
 },
 {
 "bank": "Локо-Банк",
-"name": "Локо-Вклад Промо",
+"name": "Локо-Вклад",
 "kind": "deposit",
 "term": 6,
 "rate": 13.7,
@@ -945,16 +955,6 @@
 "flex": false
 },
 {
-"bank": "Локо-Банк",
-"name": "Локо-Вклад",
-"kind": "deposit",
-"term": 6,
-"rate": 13.5,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Московский Кредитный Банк",
 "name": "МКБ. Перспектива",
 "kind": "deposit",
@@ -1083,6 +1083,16 @@
 "cap": false,
 "online": false,
 "flex": true
+},
+{
+"bank": "ДОМ.РФ Банк",
+"name": "Активный процент",
+"kind": "deposit",
+"term": 12,
+"rate": 13.3,
+"cap": false,
+"online": true,
+"flex": false
 },
 {
 "bank": "Локо-Банк",
@@ -1293,16 +1303,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "ДОМ.РФ Банк",
-"name": "Активный процент",
-"kind": "deposit",
-"term": 12,
-"rate": 13.1,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "НОВИКОМ",
@@ -2435,6 +2435,16 @@
 "flex": true
 },
 {
+"bank": "Локо-Банк",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 12,
+"rate": 11.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "НОВИКОМ",
 "name": "Капитал",
 "kind": "deposit",
@@ -2505,6 +2515,16 @@
 "flex": false
 },
 {
+"bank": "Локо-Банк",
+"name": "Локо-Вклад Промо",
+"kind": "deposit",
+"term": 12,
+"rate": 10.99,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "НОВИКОМ",
 "name": "Комфорт молодежный онлайн",
 "kind": "deposit",
@@ -2513,26 +2533,6 @@
 "cap": true,
 "online": true,
 "flex": true
-},
-{
-"bank": "Локо-Банк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 12,
-"rate": 10.9,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Локо-Банк",
-"name": "Локо-Вклад Промо",
-"kind": "deposit",
-"term": 12,
-"rate": 10.81,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Авангард",
@@ -2695,6 +2695,16 @@
 "flex": true
 },
 {
+"bank": "Локо-Банк",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 24,
+"rate": 10.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Цифра банк",
 "name": "Цифра вклад",
 "kind": "deposit",
@@ -2791,16 +2801,6 @@
 "term": 24,
 "rate": 10.0,
 "cap": true,
-"online": true,
-"flex": false
-},
-{
-"bank": "Локо-Банк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 24,
-"rate": 10.0,
-"cap": false,
 "online": true,
 "flex": false
 },
@@ -2969,7 +2969,17 @@
 "name": "Локо-Вклад (с прогрессивной ставкой)",
 "kind": "deposit",
 "term": 24,
-"rate": 8.6,
+"rate": 8.65,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Вклад (с прогрессивной ставкой)",
+"kind": "deposit",
+"term": 12,
+"rate": 8.51,
 "cap": false,
 "online": true,
 "flex": false
@@ -3003,16 +3013,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Локо-Банк",
-"name": "Локо-Вклад (с прогрессивной ставкой)",
-"kind": "deposit",
-"term": 12,
-"rate": 8.44,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Ак Барс Банк",
