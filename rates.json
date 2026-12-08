@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-07T15:10Z",
+"updated": "2026-12-08T15:28Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 312,
+"count": 315,
 "offers": [
 {
 "bank": "Банк ПСБ",
@@ -33,6 +33,16 @@
 "cap": false,
 "online": true,
 "flex": true
+},
+{
+"bank": "ТКБ Банк",
+"name": "Праздничный",
+"kind": "deposit",
+"term": 3,
+"rate": 15.25,
+"cap": false,
+"online": true,
+"flex": false
 },
 {
 "bank": "Локо-Банк",
@@ -303,16 +313,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Т-Банк",
-"name": "СмартВклад",
-"kind": "deposit",
-"term": 3,
-"rate": 14.24,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "ДОМ.РФ Банк",
@@ -1895,6 +1895,16 @@
 "flex": true
 },
 {
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 3,
+"rate": 12.42,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Альфа-Банк",
 "name": "Альфа-Вклад",
 "kind": "deposit",
@@ -2159,6 +2169,16 @@
 "name": "Горизонт",
 "kind": "deposit",
 "term": 3,
+"rate": 12.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "ТКБ Банк",
+"name": "Авансовый",
+"kind": "deposit",
+"term": 12,
 "rate": 12.0,
 "cap": false,
 "online": true,
@@ -2823,6 +2843,16 @@
 "cap": false,
 "online": true,
 "flex": true
+},
+{
+"bank": "ТКБ Банк",
+"name": "Авансовый",
+"kind": "deposit",
+"term": 24,
+"rate": 10.0,
+"cap": false,
+"online": true,
+"flex": false
 },
 {
 "bank": "Финам",
