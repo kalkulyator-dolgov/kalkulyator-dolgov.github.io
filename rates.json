@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-08T15:28Z",
+"updated": "2026-12-09T17:52Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 315,
+"count": 317,
 "offers": [
 {
 "bank": "Банк ПСБ",
@@ -465,6 +465,26 @@
 "flex": true
 },
 {
+"bank": "Русский стандарт",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 3,
+"rate": 14.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Русский стандарт",
+"name": "Новый доход",
+"kind": "deposit",
+"term": 3,
+"rate": 14.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Яндекс Банк",
 "name": "Сейв (вклад)",
 "kind": "deposit",
@@ -599,26 +619,6 @@
 "name": "Капитал сезонный",
 "kind": "deposit",
 "term": 12,
-"rate": 13.8,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Русский стандарт",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 3,
-"rate": 13.8,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Русский стандарт",
-"name": "Новый доход",
-"kind": "deposit",
-"term": 3,
 "rate": 13.8,
 "cap": false,
 "online": true,
@@ -1225,6 +1225,16 @@
 "flex": false
 },
 {
+"bank": "Русский стандарт",
+"name": "Максимальный",
+"kind": "deposit",
+"term": 3,
+"rate": 13.2,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Сбербанк",
 "name": "Лучший % (ежемесячно)",
 "kind": "deposit",
@@ -1445,16 +1455,6 @@
 "flex": false
 },
 {
-"bank": "Русский стандарт",
-"name": "Максимальный",
-"kind": "deposit",
-"term": 3,
-"rate": 13.0,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Сбербанк",
 "name": "СберВклад",
 "kind": "deposit",
@@ -1645,6 +1645,16 @@
 "flex": false
 },
 {
+"bank": "Русский стандарт",
+"name": "Максимальный",
+"kind": "deposit",
+"term": 6,
+"rate": 12.7,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Совкомбанк",
 "name": "Регулярные %%",
 "kind": "deposit",
@@ -1826,9 +1836,9 @@
 },
 {
 "bank": "Русский стандарт",
-"name": "Максимальный",
+"name": "Пенсионный",
 "kind": "deposit",
-"term": 6,
+"term": 3,
 "rate": 12.5,
 "cap": false,
 "online": true,
@@ -1881,6 +1891,16 @@
 "term": 24,
 "rate": 12.5,
 "cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Русский стандарт",
+"name": "Ежемесячный доход",
+"kind": "deposit",
+"term": 3,
+"rate": 12.49,
+"cap": true,
 "online": true,
 "flex": false
 },
@@ -1975,6 +1995,16 @@
 "flex": true
 },
 {
+"bank": "Русский стандарт",
+"name": "Ежемесячный доход",
+"kind": "deposit",
+"term": 6,
+"rate": 12.3,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
 "bank": "Совкомбанк",
 "name": "Гибкий",
 "kind": "deposit",
@@ -2033,6 +2063,16 @@
 "cap": false,
 "online": true,
 "flex": true
+},
+{
+"bank": "Русский стандарт",
+"name": "Пенсионный",
+"kind": "deposit",
+"term": 6,
+"rate": 12.2,
+"cap": false,
+"online": true,
+"flex": false
 },
 {
 "bank": "Совкомбанк",
@@ -2255,16 +2295,6 @@
 "flex": false
 },
 {
-"bank": "Русский стандарт",
-"name": "Ежемесячный доход",
-"kind": "deposit",
-"term": 6,
-"rate": 11.83,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
 "bank": "Ozon Банк",
 "name": "Срочный",
 "kind": "deposit",
@@ -2279,16 +2309,6 @@
 "name": "Времена года",
 "kind": "deposit",
 "term": 12,
-"rate": 11.8,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Русский стандарт",
-"name": "Пенсионный",
-"kind": "deposit",
-"term": 6,
 "rate": 11.8,
 "cap": false,
 "online": true,
