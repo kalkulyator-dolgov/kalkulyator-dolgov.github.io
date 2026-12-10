@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-09T17:52Z",
+"updated": "2026-12-10T19:37Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 317,
@@ -345,6 +345,16 @@
 "flex": false
 },
 {
+"bank": "Локо-Банк",
+"name": "Формула Локо",
+"kind": "deposit",
+"term": 6,
+"rate": 14.1,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "ТКБ Банк",
 "name": "Хит",
 "kind": "deposit",
@@ -386,7 +396,7 @@
 },
 {
 "bank": "Банк ПСБ",
-"name": "Сильная ставка",
+"name": "Вклад в Победу",
 "kind": "deposit",
 "term": 12,
 "rate": 14.0,
@@ -396,7 +406,7 @@
 },
 {
 "bank": "Банк ПСБ",
-"name": "Вклад в Победу",
+"name": "Сильная ставка",
 "kind": "deposit",
 "term": 12,
 "rate": 14.0,
@@ -426,7 +436,17 @@
 },
 {
 "bank": "Локо-Банк",
-"name": "Формула Локо",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 6,
+"rate": 14.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Вклад Промо",
 "kind": "deposit",
 "term": 6,
 "rate": 14.0,
@@ -515,16 +535,6 @@
 "flex": true
 },
 {
-"bank": "Локо-Банк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 6,
-"rate": 13.9,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Банк Уралсиб",
 "name": "Доход",
 "kind": "deposit",
@@ -603,16 +613,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Локо-Банк",
-"name": "Локо-Вклад Промо",
-"kind": "deposit",
-"term": 6,
-"rate": 13.8,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "НОВИКОМ",
