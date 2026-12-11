@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-10T19:37Z",
+"updated": "2026-12-11T20:48Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 317,
@@ -325,11 +325,31 @@
 "flex": true
 },
 {
+"bank": "Локо-Банк",
+"name": "Формула Локо",
+"kind": "deposit",
+"term": 6,
+"rate": 14.2,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "НОВИКОМ",
 "name": "Капитал сезонный",
 "kind": "deposit",
 "term": 3,
 "rate": 14.2,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Локо-Банк",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 6,
+"rate": 14.15,
 "cap": false,
 "online": true,
 "flex": false
@@ -345,16 +365,6 @@
 "flex": false
 },
 {
-"bank": "Локо-Банк",
-"name": "Формула Локо",
-"kind": "deposit",
-"term": 6,
-"rate": 14.1,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "ТКБ Банк",
 "name": "Хит",
 "kind": "deposit",
@@ -363,6 +373,16 @@
 "cap": true,
 "online": true,
 "flex": true
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Вклад Промо",
+"kind": "deposit",
+"term": 6,
+"rate": 14.09,
+"cap": false,
+"online": true,
+"flex": false
 },
 {
 "bank": "ТКБ Банк",
@@ -435,10 +455,20 @@
 "flex": false
 },
 {
-"bank": "Локо-Банк",
+"bank": "Газпромбанк",
 "name": "Новые деньги",
 "kind": "deposit",
-"term": 6,
+"term": 3,
+"rate": 14.0,
+"cap": false,
+"online": false,
+"flex": false
+},
+{
+"bank": "Газпромбанк",
+"name": "В Плюсе",
+"kind": "deposit",
+"term": 3,
 "rate": 14.0,
 "cap": false,
 "online": true,
@@ -446,13 +476,13 @@
 },
 {
 "bank": "Локо-Банк",
-"name": "Локо-Вклад Промо",
-"kind": "deposit",
-"term": 6,
+"name": "Локо-Счет (на ежедневный остаток)",
+"kind": "accumulative",
+"term": 0,
 "rate": 14.0,
-"cap": false,
+"cap": true,
 "online": true,
-"flex": false
+"flex": true
 },
 {
 "bank": "Московский Кредитный Банк",
@@ -535,6 +565,16 @@
 "flex": true
 },
 {
+"bank": "Локо-Банк",
+"name": "Локо-Вклад",
+"kind": "deposit",
+"term": 6,
+"rate": 13.9,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Банк Уралсиб",
 "name": "Доход",
 "kind": "deposit",
@@ -563,26 +603,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Газпромбанк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 3,
-"rate": 13.8,
-"cap": false,
-"online": false,
-"flex": false
-},
-{
-"bank": "Газпромбанк",
-"name": "В Плюсе",
-"kind": "deposit",
-"term": 3,
-"rate": 13.8,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Газпромбанк",
@@ -726,9 +746,9 @@
 },
 {
 "bank": "Локо-Банк",
-"name": "Локо-Вклад",
+"name": "Новые деньги",
 "kind": "deposit",
-"term": 6,
+"term": 3,
 "rate": 13.7,
 "cap": false,
 "online": true,
@@ -812,6 +832,16 @@
 "rate": 13.6,
 "cap": false,
 "online": false,
+"flex": false
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Вклад Промо (100 дней)",
+"kind": "deposit",
+"term": 3,
+"rate": 13.6,
+"cap": false,
+"online": true,
 "flex": false
 },
 {
@@ -1055,6 +1085,16 @@
 "flex": false
 },
 {
+"bank": "Локо-Банк",
+"name": "Локо-Вклад",
+"kind": "deposit",
+"term": 3,
+"rate": 13.4,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "ОТП Банк",
 "name": "Горизонт",
 "kind": "deposit",
@@ -1102,26 +1142,6 @@
 "rate": 13.3,
 "cap": false,
 "online": false,
-"flex": false
-},
-{
-"bank": "Локо-Банк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 3,
-"rate": 13.3,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Локо-Банк",
-"name": "Локо-Вклад Промо (100 дней)",
-"kind": "deposit",
-"term": 3,
-"rate": 13.3,
-"cap": false,
-"online": true,
 "flex": false
 },
 {
@@ -1205,8 +1225,8 @@
 "flex": false
 },
 {
-"bank": "Локо-Банк",
-"name": "Локо-Вклад",
+"bank": "Газпромбанк",
+"name": "Копить",
 "kind": "deposit",
 "term": 3,
 "rate": 13.2,
@@ -1286,6 +1306,16 @@
 },
 {
 "bank": "Альфа-Банк",
+"name": "Альфа-Вклад Пенсионный",
+"kind": "deposit",
+"term": 24,
+"rate": 13.1,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
+"bank": "Альфа-Банк",
 "name": "Альфа-Вклад. Максимальный",
 "kind": "deposit",
 "term": 24,
@@ -1355,16 +1385,6 @@
 "flex": false
 },
 {
-"bank": "Альфа-Банк",
-"name": "Альфа-Вклад Пенсионный",
-"kind": "deposit",
-"term": 24,
-"rate": 13.09,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
 "bank": "Цифра банк",
 "name": "Цифра вклад",
 "kind": "deposit",
@@ -1418,7 +1438,7 @@
 "bank": "Газпромбанк",
 "name": "Копить",
 "kind": "deposit",
-"term": 3,
+"term": 6,
 "rate": 13.0,
 "cap": false,
 "online": true,
@@ -1433,16 +1453,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Локо-Банк",
-"name": "Локо-Счет (на ежедневный остаток)",
-"kind": "accumulative",
-"term": 0,
-"rate": 13.0,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "Россельхозбанк",
@@ -1559,16 +1569,6 @@
 "name": "Стабильный доход",
 "kind": "deposit",
 "term": 12,
-"rate": 12.8,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Газпромбанк",
-"name": "Копить",
-"kind": "deposit",
-"term": 6,
 "rate": 12.8,
 "cap": false,
 "online": true,
@@ -2415,11 +2415,31 @@
 "flex": false
 },
 {
+"bank": "Локо-Банк",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 12,
+"rate": 11.4,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "БКС Банк",
 "name": "Быстрый доход",
 "kind": "deposit",
 "term": 12,
 "rate": 11.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Локо-Банк",
+"name": "Локо-Вклад Промо",
+"kind": "deposit",
+"term": 12,
+"rate": 11.27,
 "cap": false,
 "online": true,
 "flex": false
@@ -2473,16 +2493,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Локо-Банк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 12,
-"rate": 11.0,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "НОВИКОМ",
@@ -2550,16 +2560,6 @@
 "kind": "deposit",
 "term": 24,
 "rate": 11.0,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Локо-Банк",
-"name": "Локо-Вклад Промо",
-"kind": "deposit",
-"term": 12,
-"rate": 10.99,
 "cap": false,
 "online": true,
 "flex": false
@@ -3019,7 +3019,7 @@
 "name": "Локо-Вклад (с прогрессивной ставкой)",
 "kind": "deposit",
 "term": 24,
-"rate": 8.65,
+"rate": 8.7,
 "cap": false,
 "online": true,
 "flex": false
@@ -3029,7 +3029,7 @@
 "name": "Локо-Вклад (с прогрессивной ставкой)",
 "kind": "deposit",
 "term": 12,
-"rate": 8.51,
+"rate": 8.56,
 "cap": false,
 "online": true,
 "flex": false
