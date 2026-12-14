@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-13T19:01Z",
+"updated": "2026-12-14T20:46Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 317,
+"count": 320,
 "offers": [
 {
 "bank": "Банк ПСБ",
@@ -416,7 +416,7 @@
 },
 {
 "bank": "Банк ПСБ",
-"name": "Вклад в Победу",
+"name": "Сильная ставка",
 "kind": "deposit",
 "term": 12,
 "rate": 14.0,
@@ -426,7 +426,7 @@
 },
 {
 "bank": "Банк ПСБ",
-"name": "Сильная ставка",
+"name": "Вклад в Победу",
 "kind": "deposit",
 "term": 12,
 "rate": 14.0,
@@ -865,36 +865,6 @@
 "flex": false
 },
 {
-"bank": "Фора-Банк",
-"name": "Сберегательный онлайн",
-"kind": "deposit",
-"term": 3,
-"rate": 13.6,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Сберегательный онлайн",
-"kind": "deposit",
-"term": 6,
-"rate": 13.6,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Фаворит",
-"kind": "deposit",
-"term": 6,
-"rate": 13.52,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
 "bank": "Альфа-Банк",
 "name": "Альфа-Вклад Пенсионный",
 "kind": "deposit",
@@ -911,6 +881,16 @@
 "term": 3,
 "rate": 13.5,
 "cap": true,
+"online": true,
+"flex": false
+},
+{
+"bank": "БКС Банк",
+"name": "Профит",
+"kind": "deposit",
+"term": 12,
+"rate": 13.5,
+"cap": false,
 "online": true,
 "flex": false
 },
@@ -1065,6 +1045,26 @@
 "flex": false
 },
 {
+"bank": "Фора-Банк",
+"name": "Сберегательный онлайн",
+"kind": "deposit",
+"term": 3,
+"rate": 13.45,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Сберегательный онлайн",
+"kind": "deposit",
+"term": 6,
+"rate": 13.45,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
 "bank": "ВТБ",
 "name": "Вместе",
 "kind": "deposit",
@@ -1106,23 +1106,43 @@
 },
 {
 "bank": "Фора-Банк",
-"name": "Сберегательный ",
-"kind": "deposit",
-"term": 3,
-"rate": 13.35,
-"cap": false,
-"online": false,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Сберегательный ",
+"name": "Фаворит",
 "kind": "deposit",
 "term": 6,
-"rate": 13.35,
+"rate": 13.31,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
+"bank": "БКС Банк",
+"name": "Импульс",
+"kind": "deposit",
+"term": 3,
+"rate": 13.3,
 "cap": false,
-"online": false,
-"flex": true
+"online": true,
+"flex": false
+},
+{
+"bank": "БКС Банк",
+"name": "Импульс плюс",
+"kind": "deposit",
+"term": 6,
+"rate": 13.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "БКС Банк",
+"name": "Профит промо",
+"kind": "deposit",
+"term": 6,
+"rate": 13.3,
+"cap": false,
+"online": true,
+"flex": false
 },
 {
 "bank": "ДОМ.РФ Банк",
@@ -1143,26 +1163,6 @@
 "cap": false,
 "online": false,
 "flex": false
-},
-{
-"bank": "Фора-Банк",
-"name": "Фора-Хит",
-"kind": "deposit",
-"term": 3,
-"rate": 13.26,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Пенсионный",
-"kind": "deposit",
-"term": 3,
-"rate": 13.26,
-"cap": true,
-"online": false,
-"flex": true
 },
 {
 "bank": "КАМКОМБАНК",
@@ -1265,21 +1265,31 @@
 "flex": false
 },
 {
-"bank": "Фора-Банк",
-"name": "Рантье",
-"kind": "deposit",
-"term": 6,
-"rate": 13.2,
-"cap": false,
-"online": false,
-"flex": true
-},
-{
 "bank": "КАМКОМБАНК",
 "name": "Правильный выбор",
 "kind": "deposit",
 "term": 6,
 "rate": 13.16,
+"cap": false,
+"online": false,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Сберегательный ",
+"kind": "deposit",
+"term": 3,
+"rate": 13.15,
+"cap": false,
+"online": false,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Сберегательный ",
+"kind": "deposit",
+"term": 6,
+"rate": 13.15,
 "cap": false,
 "online": false,
 "flex": true
@@ -1303,6 +1313,26 @@
 "cap": true,
 "online": true,
 "flex": false
+},
+{
+"bank": "Фора-Банк",
+"name": "Фора-Хит",
+"kind": "deposit",
+"term": 3,
+"rate": 13.11,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Пенсионный",
+"kind": "deposit",
+"term": 3,
+"rate": 13.11,
+"cap": true,
+"online": false,
+"flex": true
 },
 {
 "bank": "Альфа-Банк",
@@ -1406,16 +1436,6 @@
 },
 {
 "bank": "БКС Банк",
-"name": "Профит",
-"kind": "deposit",
-"term": 12,
-"rate": 13.0,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "БКС Банк",
 "name": "Выгодный",
 "kind": "deposit",
 "term": 24,
@@ -1492,6 +1512,16 @@
 "rate": 13.0,
 "cap": false,
 "online": true,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Рантье",
+"kind": "deposit",
+"term": 6,
+"rate": 13.0,
+"cap": false,
+"online": false,
 "flex": true
 },
 {
@@ -1665,16 +1695,6 @@
 "flex": false
 },
 {
-"bank": "Фора-Банк",
-"name": "Сберегательный онлайн",
-"kind": "deposit",
-"term": 12,
-"rate": 12.7,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
 "bank": "Сбербанк",
 "name": "Зарплатный максимум",
 "kind": "deposit",
@@ -1736,7 +1756,7 @@
 },
 {
 "bank": "Фора-Банк",
-"name": "Перспектива",
+"name": "Сберегательный онлайн",
 "kind": "deposit",
 "term": 12,
 "rate": 12.6,
@@ -1895,6 +1915,16 @@
 "flex": false
 },
 {
+"bank": "Фора-Банк",
+"name": "Перспектива",
+"kind": "deposit",
+"term": 12,
+"rate": 12.5,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
 "bank": "Русский стандарт",
 "name": "Ежемесячный доход",
 "kind": "deposit",
@@ -1903,16 +1933,6 @@
 "cap": true,
 "online": true,
 "flex": false
-},
-{
-"bank": "Фора-Банк",
-"name": "Сберегательный ",
-"kind": "deposit",
-"term": 12,
-"rate": 12.45,
-"cap": false,
-"online": false,
-"flex": true
 },
 {
 "bank": "Т-Банк",
@@ -1953,16 +1973,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Фора-Банк",
-"name": "Рантье",
-"kind": "deposit",
-"term": 12,
-"rate": 12.35,
-"cap": false,
-"online": false,
-"flex": true
 },
 {
 "bank": "Финам",
@@ -2035,6 +2045,26 @@
 "flex": true
 },
 {
+"bank": "Фора-Банк",
+"name": "Сберегательный ",
+"kind": "deposit",
+"term": 12,
+"rate": 12.3,
+"cap": false,
+"online": false,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Сберегательный онлайн",
+"kind": "deposit",
+"term": 24,
+"rate": 12.3,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
 "bank": "Инго Банк",
 "name": "Пенсионный счет",
 "kind": "accumulative",
@@ -2083,6 +2113,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Фора-Банк",
+"name": "Рантье",
+"kind": "deposit",
+"term": 12,
+"rate": 12.2,
+"cap": false,
+"online": false,
+"flex": true
 },
 {
 "bank": "БКС Банк",
@@ -2232,6 +2272,16 @@
 "rate": 12.0,
 "cap": true,
 "online": true,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Сберегательный ",
+"kind": "deposit",
+"term": 24,
+"rate": 12.0,
+"cap": false,
+"online": false,
 "flex": true
 },
 {
@@ -2463,6 +2513,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Фора-Банк",
+"name": "Рантье",
+"kind": "deposit",
+"term": 24,
+"rate": 11.2,
+"cap": false,
+"online": false,
+"flex": true
 },
 {
 "bank": "Банк ПСБ",
@@ -2775,16 +2835,6 @@
 "flex": false
 },
 {
-"bank": "Фора-Банк",
-"name": "Сберегательный онлайн",
-"kind": "deposit",
-"term": 24,
-"rate": 10.2,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
 "bank": "Сбербанк",
 "name": "Зарплатный максимум",
 "kind": "deposit",
@@ -2812,16 +2862,6 @@
 "rate": 10.1,
 "cap": true,
 "online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Сберегательный ",
-"kind": "deposit",
-"term": 24,
-"rate": 10.1,
-"cap": false,
-"online": false,
 "flex": true
 },
 {
@@ -2932,16 +2972,6 @@
 "rate": 9.6,
 "cap": true,
 "online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Рантье",
-"kind": "deposit",
-"term": 24,
-"rate": 9.6,
-"cap": false,
-"online": false,
 "flex": true
 },
 {
