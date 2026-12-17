@@ -1,9 +1,19 @@
 {
-"updated": "2026-12-16T15:21Z",
+"updated": "2026-12-17T10:56Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 315,
+"count": 319,
 "offers": [
+{
+"bank": "Т-Банк",
+"name": "ПростоВклад",
+"kind": "deposit",
+"term": 24,
+"rate": 16.5,
+"cap": false,
+"online": true,
+"flex": true
+},
 {
 "bank": "Т-Банк",
 "name": "СмартВклад",
@@ -33,6 +43,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Т-Банк",
+"name": "ПростоВклад",
+"kind": "deposit",
+"term": 12,
+"rate": 16.0,
+"cap": false,
+"online": true,
+"flex": true
 },
 {
 "bank": "Яндекс Банк",
@@ -645,6 +665,26 @@
 "flex": false
 },
 {
+"bank": "Русский стандарт",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 6,
+"rate": 13.8,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Русский стандарт",
+"name": "Новый доход",
+"kind": "deposit",
+"term": 6,
+"rate": 13.8,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "ВТБ",
 "name": "ВТБ-Накопительный счет (% на ежедневный остаток)",
 "kind": "accumulative",
@@ -835,26 +875,6 @@
 "flex": false
 },
 {
-"bank": "Русский стандарт",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 6,
-"rate": 13.6,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Русский стандарт",
-"name": "Новый доход",
-"kind": "deposit",
-"term": 6,
-"rate": 13.6,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Альфа-Банк",
 "name": "Альфа-Вклад Пенсионный",
 "kind": "deposit",
@@ -1033,6 +1053,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Т-Банк",
+"name": "ПростоВклад",
+"kind": "deposit",
+"term": 6,
+"rate": 13.5,
+"cap": false,
+"online": true,
+"flex": true
 },
 {
 "bank": "Энерготрансбанк",
@@ -1507,6 +1537,16 @@
 {
 "bank": "Совкомбанк",
 "name": "Гибкий",
+"kind": "deposit",
+"term": 3,
+"rate": 13.0,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
+"bank": "Т-Банк",
+"name": "ПростоВклад",
 "kind": "deposit",
 "term": 3,
 "rate": 13.0,
