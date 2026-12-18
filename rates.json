@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-17T10:56Z",
+"updated": "2026-12-18T10:30Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 319,
@@ -1165,6 +1165,16 @@
 "flex": false
 },
 {
+"bank": "Банк СГБ",
+"name": "Еловый фреш",
+"kind": "deposit",
+"term": 3,
+"rate": 13.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Газпромбанк",
 "name": "Ключевой момент 2.0",
 "kind": "deposit",
@@ -1397,16 +1407,6 @@
 {
 "bank": "БКС Банк",
 "name": "Импульс",
-"kind": "deposit",
-"term": 3,
-"rate": 13.1,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Банк СГБ",
-"name": "Всегда в плюсе",
 "kind": "deposit",
 "term": 3,
 "rate": 13.1,
@@ -1786,7 +1786,7 @@
 },
 {
 "bank": "Банк СГБ",
-"name": "Всегда в плюсе",
+"name": "Еловый фреш",
 "kind": "deposit",
 "term": 6,
 "rate": 12.6,
@@ -2836,7 +2836,7 @@
 },
 {
 "bank": "Банк СГБ",
-"name": "Всегда в плюсе",
+"name": "Еловый фреш",
 "kind": "deposit",
 "term": 12,
 "rate": 10.1,
@@ -3016,7 +3016,7 @@
 },
 {
 "bank": "Банк СГБ",
-"name": "Всегда в плюсе",
+"name": "Еловый фреш",
 "kind": "deposit",
 "term": 24,
 "rate": 8.8,
