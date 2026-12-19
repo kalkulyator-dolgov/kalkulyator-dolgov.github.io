@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-18T10:30Z",
+"updated": "2026-12-19T09:59Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 319,
@@ -85,6 +85,16 @@
 "flex": false
 },
 {
+"bank": "Вайлдберриз Банк",
+"name": "Оптимальный",
+"kind": "deposit",
+"term": 12,
+"rate": 15.2,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Локо-Банк",
 "name": "Локо-Счет Плюс (на минимальный остаток)",
 "kind": "accumulative",
@@ -162,6 +172,16 @@
 "rate": 15.0,
 "cap": false,
 "online": false,
+"flex": false
+},
+{
+"bank": "Московский Кредитный Банк",
+"name": "МКБ. Перспектива",
+"kind": "deposit",
+"term": 6,
+"rate": 15.0,
+"cap": false,
+"online": true,
 "flex": false
 },
 {
@@ -247,6 +267,16 @@
 {
 "bank": "Вайлдберриз Банк",
 "name": "Оптимальный",
+"kind": "deposit",
+"term": 3,
+"rate": 14.5,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Московский Кредитный Банк",
+"name": "МКБ. Перспектива",
 "kind": "deposit",
 "term": 3,
 "rate": 14.5,
@@ -483,26 +513,6 @@
 "cap": true,
 "online": true,
 "flex": true
-},
-{
-"bank": "Московский Кредитный Банк",
-"name": "МКБ. Перспектива",
-"kind": "deposit",
-"term": 3,
-"rate": 14.0,
-"cap": false,
-"online": false,
-"flex": false
-},
-{
-"bank": "Московский Кредитный Банк",
-"name": "МКБ. Перспектива",
-"kind": "deposit",
-"term": 6,
-"rate": 14.0,
-"cap": false,
-"online": false,
-"flex": false
 },
 {
 "bank": "Россельхозбанк",
@@ -755,16 +765,6 @@
 "flex": true
 },
 {
-"bank": "Вайлдберриз Банк",
-"name": "Оптимальный",
-"kind": "deposit",
-"term": 12,
-"rate": 13.7,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Газпромбанк",
 "name": "ГПБ-вклад",
 "kind": "deposit",
@@ -991,7 +991,7 @@
 "term": 12,
 "rate": 13.5,
 "cap": false,
-"online": false,
+"online": true,
 "flex": false
 },
 {
@@ -1871,7 +1871,7 @@
 "term": 24,
 "rate": 12.5,
 "cap": false,
-"online": false,
+"online": true,
 "flex": false
 },
 {
