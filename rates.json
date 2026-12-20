@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-19T09:59Z",
+"updated": "2026-12-20T10:05Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 319,
@@ -1605,6 +1605,16 @@
 "flex": false
 },
 {
+"bank": "Русский стандарт",
+"name": "Максимальный",
+"kind": "deposit",
+"term": 6,
+"rate": 12.9,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Совкомбанк",
 "name": "Регулярные %%",
 "kind": "deposit",
@@ -1619,6 +1629,16 @@
 "name": "Стабильный доход",
 "kind": "deposit",
 "term": 12,
+"rate": 12.8,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Банк Уралсиб",
+"name": "Доход",
+"kind": "deposit",
+"term": 24,
 "rate": 12.8,
 "cap": false,
 "online": true,
@@ -1705,16 +1725,6 @@
 "flex": false
 },
 {
-"bank": "Русский стандарт",
-"name": "Максимальный",
-"kind": "deposit",
-"term": 6,
-"rate": 12.7,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Совкомбанк",
 "name": "Регулярные %%",
 "kind": "deposit",
@@ -1765,6 +1775,16 @@
 "flex": false
 },
 {
+"bank": "Русский стандарт",
+"name": "Продвинутый процент",
+"kind": "deposit",
+"term": 6,
+"rate": 12.61,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "БКС Банк",
 "name": "Выгодный",
 "kind": "deposit",
@@ -1807,6 +1827,16 @@
 {
 "bank": "Альфа-Банк",
 "name": "Альфа-Вклад",
+"kind": "deposit",
+"term": 6,
+"rate": 12.51,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
+"bank": "Русский стандарт",
+"name": "Ежемесячный доход",
 "kind": "deposit",
 "term": 6,
 "rate": 12.51,
@@ -2015,6 +2045,16 @@
 "flex": false
 },
 {
+"bank": "Русский стандарт",
+"name": "Пенсионный",
+"kind": "deposit",
+"term": 6,
+"rate": 12.4,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "Финам",
 "name": "Ваши правила",
 "kind": "deposit",
@@ -2043,16 +2083,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Русский стандарт",
-"name": "Ежемесячный доход",
-"kind": "deposit",
-"term": 6,
-"rate": 12.3,
-"cap": true,
-"online": true,
-"flex": false
 },
 {
 "bank": "Совкомбанк",
@@ -2113,16 +2143,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Русский стандарт",
-"name": "Пенсионный",
-"kind": "deposit",
-"term": 6,
-"rate": 12.2,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Совкомбанк",
@@ -2305,16 +2325,6 @@
 "flex": true
 },
 {
-"bank": "Русский стандарт",
-"name": "Продвинутый процент",
-"kind": "deposit",
-"term": 6,
-"rate": 11.92,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
 "bank": "Кредит Европа Банк (Россия)",
 "name": "Срочный",
 "kind": "deposit",
@@ -2443,16 +2453,6 @@
 "cap": true,
 "online": true,
 "flex": true
-},
-{
-"bank": "Банк Уралсиб",
-"name": "Доход",
-"kind": "deposit",
-"term": 24,
-"rate": 11.4,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Локо-Банк",
