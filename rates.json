@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-20T10:05Z",
+"updated": "2026-12-21T11:44Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 319,
@@ -3076,6 +3076,16 @@
 },
 {
 "bank": "Сбербанк",
+"name": "Зарплатный максимум",
+"kind": "deposit",
+"term": 24,
+"rate": 8.5,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
+"bank": "Сбербанк",
 "name": "СберВклад",
 "kind": "deposit",
 "term": 24,
@@ -3162,16 +3172,6 @@
 "rate": 7.76,
 "cap": true,
 "online": false,
-"flex": true
-},
-{
-"bank": "Сбербанк",
-"name": "Зарплатный максимум",
-"kind": "deposit",
-"term": 24,
-"rate": 7.5,
-"cap": false,
-"online": true,
 "flex": true
 },
 {
