@@ -1,29 +1,9 @@
 {
-"updated": "2026-12-21T11:44Z",
+"updated": "2026-12-22T11:29Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 319,
+"count": 322,
 "offers": [
-{
-"bank": "Т-Банк",
-"name": "ПростоВклад",
-"kind": "deposit",
-"term": 24,
-"rate": 16.5,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
-"bank": "Т-Банк",
-"name": "СмартВклад",
-"kind": "deposit",
-"term": 24,
-"rate": 16.44,
-"cap": true,
-"online": true,
-"flex": true
-},
 {
 "bank": "Банк ПСБ",
 "name": "Импульс",
@@ -45,32 +25,12 @@
 "flex": false
 },
 {
-"bank": "Т-Банк",
-"name": "ПростоВклад",
-"kind": "deposit",
-"term": 12,
-"rate": 16.0,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
 "bank": "Яндекс Банк",
 "name": "Сейв (накопительный)",
 "kind": "accumulative",
 "term": 0,
 "rate": 15.5,
 "cap": false,
-"online": true,
-"flex": true
-},
-{
-"bank": "Т-Банк",
-"name": "СмартВклад",
-"kind": "deposit",
-"term": 12,
-"rate": 15.45,
-"cap": true,
 "online": true,
 "flex": true
 },
@@ -185,6 +145,26 @@
 "flex": false
 },
 {
+"bank": "Т-Банк",
+"name": "ПростоВклад",
+"kind": "deposit",
+"term": 3,
+"rate": 15.0,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
+"bank": "Т-Банк",
+"name": "ПростоВклад",
+"kind": "deposit",
+"term": 24,
+"rate": 15.0,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
 "bank": "Яндекс Банк",
 "name": "Сейв (вклад)",
 "kind": "deposit",
@@ -193,6 +173,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 3,
+"rate": 14.97,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "ТКБ Банк",
@@ -209,6 +199,16 @@
 "name": "Локо-Счет Плюс (на ежедневный остаток)",
 "kind": "accumulative",
 "term": 0,
+"rate": 14.75,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 24,
 "rate": 14.75,
 "cap": true,
 "online": true,
@@ -295,6 +295,16 @@
 "flex": true
 },
 {
+"bank": "Т-Банк",
+"name": "ПростоВклад",
+"kind": "deposit",
+"term": 12,
+"rate": 14.5,
+"cap": false,
+"online": true,
+"flex": true
+},
+{
 "bank": "ТКБ Банк",
 "name": "Новые деньги",
 "kind": "deposit",
@@ -375,6 +385,16 @@
 "flex": true
 },
 {
+"bank": "Банк ПСБ",
+"name": "Вклад в Победу",
+"kind": "deposit",
+"term": 6,
+"rate": 14.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
 "bank": "ДОМ.РФ Банк",
 "name": "Мой Дом",
 "kind": "deposit",
@@ -410,6 +430,16 @@
 "kind": "deposit",
 "term": 6,
 "rate": 14.15,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Банк ПСБ",
+"name": "Вклад в Победу",
+"kind": "deposit",
+"term": 3,
+"rate": 14.1,
 "cap": false,
 "online": true,
 "flex": false
@@ -459,6 +489,16 @@
 "name": "Мой выбор",
 "kind": "deposit",
 "term": 3,
+"rate": 14.0,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Банк ПСБ",
+"name": "Вклад в Победу",
+"kind": "deposit",
+"term": 12,
 "rate": 14.0,
 "cap": false,
 "online": true,
@@ -693,6 +733,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 12,
+"rate": 13.8,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "ВТБ",
@@ -1545,16 +1595,6 @@
 "flex": true
 },
 {
-"bank": "Т-Банк",
-"name": "ПростоВклад",
-"kind": "deposit",
-"term": 3,
-"rate": 13.0,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
 "bank": "Фора-Банк",
 "name": "Рантье",
 "kind": "deposit",
@@ -1733,16 +1773,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Т-Банк",
-"name": "СмартВклад",
-"kind": "deposit",
-"term": 3,
-"rate": 12.7,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "Сбербанк",
