@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-22T11:29Z",
+"updated": "2026-12-23T11:26Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 322,
+"count": 323,
 "offers": [
 {
 "bank": "Банк ПСБ",
@@ -485,6 +485,16 @@
 "flex": false
 },
 {
+"bank": "Ак Барс Банк",
+"name": "Достояние",
+"kind": "deposit",
+"term": 3,
+"rate": 14.0,
+"cap": false,
+"online": false,
+"flex": false
+},
+{
 "bank": "Банк ПСБ",
 "name": "Мой выбор",
 "kind": "deposit",
@@ -496,7 +506,7 @@
 },
 {
 "bank": "Банк ПСБ",
-"name": "Вклад в Победу",
+"name": "Сильная ставка",
 "kind": "deposit",
 "term": 12,
 "rate": 14.0,
@@ -506,7 +516,7 @@
 },
 {
 "bank": "Банк ПСБ",
-"name": "Сильная ставка",
+"name": "Вклад в Победу",
 "kind": "deposit",
 "term": 12,
 "rate": 14.0,
@@ -582,6 +592,16 @@
 "rate": 14.0,
 "cap": false,
 "online": true,
+"flex": false
+},
+{
+"bank": "Совкомбанк",
+"name": "Доходный плюс",
+"kind": "deposit",
+"term": 12,
+"rate": 14.0,
+"cap": false,
+"online": false,
 "flex": false
 },
 {
@@ -1472,16 +1492,6 @@
 "rate": 13.1,
 "cap": false,
 "online": true,
-"flex": false
-},
-{
-"bank": "Совкомбанк",
-"name": "Доходный плюс",
-"kind": "deposit",
-"term": 12,
-"rate": 13.1,
-"cap": false,
-"online": false,
 "flex": false
 },
 {
