@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-23T11:26Z",
+"updated": "2026-12-24T11:25Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 323,
+"count": 327,
 "offers": [
 {
 "bank": "Банк ПСБ",
@@ -355,6 +355,16 @@
 "flex": false
 },
 {
+"bank": "ВТБ",
+"name": "ВТБ Вклад",
+"kind": "deposit",
+"term": 24,
+"rate": 14.4,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "ДОМ.РФ Банк",
 "name": "Активный процент",
 "kind": "deposit",
@@ -389,6 +399,26 @@
 "name": "Вклад в Победу",
 "kind": "deposit",
 "term": 6,
+"rate": 14.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Русский стандарт",
+"name": "Новые деньги",
+"kind": "deposit",
+"term": 3,
+"rate": 14.3,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Русский стандарт",
+"name": "Новый доход",
+"kind": "deposit",
+"term": 3,
 "rate": 14.3,
 "cap": false,
 "online": true,
@@ -443,6 +473,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "ВТБ",
+"name": "ВТБ Вклад",
+"kind": "deposit",
+"term": 12,
+"rate": 14.1,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "ТКБ Банк",
@@ -573,26 +613,6 @@
 "cap": true,
 "online": true,
 "flex": true
-},
-{
-"bank": "Русский стандарт",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 3,
-"rate": 14.0,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Русский стандарт",
-"name": "Новый доход",
-"kind": "deposit",
-"term": 3,
-"rate": 14.0,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Совкомбанк",
@@ -825,16 +845,6 @@
 "flex": false
 },
 {
-"bank": "ВТБ",
-"name": "ВТБ Вклад",
-"kind": "deposit",
-"term": 24,
-"rate": 13.7,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Газпромбанк",
 "name": "ГПБ-вклад",
 "kind": "deposit",
@@ -996,16 +1006,6 @@
 },
 {
 "bank": "ВТБ",
-"name": "ВТБ Вклад",
-"kind": "deposit",
-"term": 12,
-"rate": 13.5,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "ВТБ",
 "name": "Вместе",
 "kind": "deposit",
 "term": 12,
@@ -1086,7 +1086,27 @@
 },
 {
 "bank": "Сбербанк",
+"name": "Лучший %",
+"kind": "deposit",
+"term": 3,
+"rate": 13.5,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Сбербанк",
 "name": "Лучший % (в конце срока)",
+"kind": "deposit",
+"term": 6,
+"rate": 13.5,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Сбербанк",
+"name": "Лучший %",
 "kind": "deposit",
 "term": 6,
 "rate": 13.5,
@@ -1725,6 +1745,16 @@
 "flex": false
 },
 {
+"bank": "Финам",
+"name": "Ваши правила",
+"kind": "deposit",
+"term": 3,
+"rate": 12.73,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Цифра банк",
 "name": "Цифра вклад",
 "kind": "deposit",
@@ -2098,8 +2128,8 @@
 "bank": "Финам",
 "name": "Ваши правила",
 "kind": "deposit",
-"term": 3,
-"rate": 12.32,
+"term": 6,
+"rate": 12.4,
 "cap": true,
 "online": true,
 "flex": true
@@ -2335,16 +2365,6 @@
 "flex": false
 },
 {
-"bank": "Финам",
-"name": "Ваши правила",
-"kind": "deposit",
-"term": 6,
-"rate": 12.0,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Фора-Банк",
 "name": "Сберегательный ",
 "kind": "deposit",
@@ -2505,6 +2525,16 @@
 "flex": false
 },
 {
+"bank": "Финам",
+"name": "Ваши правила",
+"kind": "deposit",
+"term": 12,
+"rate": 11.4,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "БКС Банк",
 "name": "Быстрый доход",
 "kind": "deposit",
@@ -2635,14 +2665,14 @@
 "flex": false
 },
 {
-"bank": "Финам",
-"name": "Ваши правила",
+"bank": "Сбербанк",
+"name": "Лучший %",
 "kind": "deposit",
 "term": 12,
 "rate": 11.0,
-"cap": true,
+"cap": false,
 "online": true,
-"flex": true
+"flex": false
 },
 {
 "bank": "Яндекс Банк",
@@ -3097,6 +3127,16 @@
 {
 "bank": "Сбербанк",
 "name": "Лучший % (в конце срока)",
+"kind": "deposit",
+"term": 24,
+"rate": 8.5,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "Сбербанк",
+"name": "Лучший %",
 "kind": "deposit",
 "term": 24,
 "rate": 8.5,
