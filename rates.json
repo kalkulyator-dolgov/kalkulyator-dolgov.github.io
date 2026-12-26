@@ -1,8 +1,8 @@
 {
-"updated": "2026-12-25T11:29Z",
+"updated": "2026-12-26T10:56Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 327,
+"count": 323,
 "offers": [
 {
 "bank": "Ozon Банк",
@@ -185,6 +185,16 @@
 "flex": false
 },
 {
+"bank": "Сбербанк",
+"name": "Накопительный",
+"kind": "accumulative",
+"term": 0,
+"rate": 15.0,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Т-Банк",
 "name": "ПростоВклад",
 "kind": "deposit",
@@ -323,16 +333,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Сбербанк",
-"name": "Накопительный",
-"kind": "accumulative",
-"term": 0,
-"rate": 14.5,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "Т-Банк",
@@ -1646,21 +1646,11 @@
 },
 {
 "bank": "Сбербанк",
-"name": "СберВклад",
-"kind": "deposit",
-"term": 3,
+"name": "Накопительный (на ежедневный остаток)",
+"kind": "accumulative",
+"term": 0,
 "rate": 13.0,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
-"bank": "Сбербанк",
-"name": "СберВклад",
-"kind": "deposit",
-"term": 6,
-"rate": 13.0,
-"cap": false,
+"cap": true,
 "online": true,
 "flex": true
 },
@@ -2057,16 +2047,6 @@
 {
 "bank": "Сбербанк",
 "name": "Пенсионный старт",
-"kind": "accumulative",
-"term": 0,
-"rate": 12.5,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "Сбербанк",
-"name": "Накопительный (на ежедневный остаток)",
 "kind": "accumulative",
 "term": 0,
 "rate": 12.5,
@@ -2795,16 +2775,6 @@
 "flex": true
 },
 {
-"bank": "Сбербанк",
-"name": "СберВклад",
-"kind": "deposit",
-"term": 12,
-"rate": 10.5,
-"cap": false,
-"online": true,
-"flex": true
-},
-{
 "bank": "Банк ПСБ",
 "name": "Мои возможности",
 "kind": "deposit",
@@ -3163,16 +3133,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Сбербанк",
-"name": "СберВклад",
-"kind": "deposit",
-"term": 24,
-"rate": 8.5,
-"cap": false,
-"online": true,
-"flex": true
 },
 {
 "bank": "Ак Барс Банк",
