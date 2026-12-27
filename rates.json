@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-26T10:56Z",
+"updated": "2026-12-27T11:07Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 323,
@@ -279,7 +279,7 @@
 "name": "Старт",
 "kind": "deposit",
 "term": 12,
-"rate": 14.67,
+"rate": 14.66,
 "cap": true,
 "online": true,
 "flex": false
@@ -2579,7 +2579,7 @@
 "name": "Локо-Вклад Промо",
 "kind": "deposit",
 "term": 12,
-"rate": 11.27,
+"rate": 11.25,
 "cap": false,
 "online": true,
 "flex": false
@@ -3089,7 +3089,7 @@
 "name": "Локо-Вклад (с прогрессивной ставкой)",
 "kind": "deposit",
 "term": 12,
-"rate": 8.56,
+"rate": 8.55,
 "cap": false,
 "online": true,
 "flex": false
