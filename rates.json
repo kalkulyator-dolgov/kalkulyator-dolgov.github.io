@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-27T11:07Z",
+"updated": "2026-12-28T12:59Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 323,
@@ -23,16 +23,6 @@
 "cap": true,
 "online": true,
 "flex": true
-},
-{
-"bank": "ДОМ.РФ Банк",
-"name": "Активный процент",
-"kind": "deposit",
-"term": 3,
-"rate": 16.0,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Яндекс Банк",
@@ -142,6 +132,16 @@
 "rate": 15.0,
 "cap": false,
 "online": false,
+"flex": false
+},
+{
+"bank": "ДОМ.РФ Банк",
+"name": "Активный процент",
+"kind": "deposit",
+"term": 3,
+"rate": 15.0,
+"cap": false,
+"online": true,
 "flex": false
 },
 {
@@ -279,7 +279,7 @@
 "name": "Старт",
 "kind": "deposit",
 "term": 12,
-"rate": 14.66,
+"rate": 14.67,
 "cap": true,
 "online": true,
 "flex": false
@@ -329,6 +329,16 @@
 "name": "Оптимальный",
 "kind": "deposit",
 "term": 3,
+"rate": 14.5,
+"cap": false,
+"online": true,
+"flex": false
+},
+{
+"bank": "ДОМ.РФ Банк",
+"name": "Активный процент",
+"kind": "deposit",
+"term": 6,
 "rate": 14.5,
 "cap": false,
 "online": true,
@@ -428,7 +438,7 @@
 "bank": "ДОМ.РФ Банк",
 "name": "Активный процент",
 "kind": "deposit",
-"term": 6,
+"term": 12,
 "rate": 14.4,
 "cap": false,
 "online": true,
@@ -1383,16 +1393,6 @@
 "cap": false,
 "online": false,
 "flex": true
-},
-{
-"bank": "ДОМ.РФ Банк",
-"name": "Активный процент",
-"kind": "deposit",
-"term": 12,
-"rate": 13.3,
-"cap": false,
-"online": true,
-"flex": false
 },
 {
 "bank": "Локо-Банк",
