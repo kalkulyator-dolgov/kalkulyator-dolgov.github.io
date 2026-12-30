@@ -8,7 +8,7 @@
   const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const num = v => { const n = parseFloat(String(v).replace(/\s/g, '').replace(',', '.')); return isFinite(n) ? n : 0; };
 
-  const blank = () => ({ holds: [], offers: [], newMoney: '', liquid: '', horizon: 12, otherIncome: '', prior2026: '', key2027: 15, reserve: 0 });
+  const blank = () => ({ holds: [], offers: [], newMoney: '', liquid: '', horizon: 12, sameBase: '', startPeriod: new Date().toLocaleDateString('sv-SE').slice(0,7), prior2026: '', key2027: 15, reserve: 0 });
   let state = blank(), seq = 1;
 
   function persist() { try { if ($('remember').checked) localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { } }
@@ -45,19 +45,21 @@ ${fld('Предел суммы (пусто = без предела)', 'maxAmount
   }
   function counts() { $('holdCount').textContent = state.holds.length ? state.holds.length + ' шт.' : ''; $('offCount').textContent = state.offers.length ? state.offers.length + ' предложений' : ''; }
   function bindTop() {
+    $('startPeriod').value=state.startPeriod;
     $('newMoney').value = state.newMoney; $('liquid').value = state.liquid; $('horizon').value = state.horizon;
-    $('otherIncome').value = state.otherIncome; $('prior2026').value = state.prior2026; $('key2027').value = state.key2027; $('reserve').value = state.reserve;
+    $('otherIncome').value = state.sameBase; $('prior2026').value = state.prior2026; $('key2027').value = state.key2027; $('reserve').value = state.reserve;
   }
   function readTop() {
+    state.startPeriod=$('startPeriod').value;
     state.newMoney = $('newMoney').value; state.liquid = $('liquid').value; state.horizon = +$('horizon').value;
-    state.otherIncome = $('otherIncome').value; state.prior2026 = $('prior2026').value; state.key2027 = $('key2027').value; state.reserve = $('reserve').value;
+    state.sameBase = $('otherIncome').value; state.prior2026 = $('prior2026').value; state.key2027 = $('key2027').value; state.reserve = $('reserve').value;
   }
 
   // ---- расчёт ----
   function opts() {
-    return { horizonMonths: state.horizon, startYear: 2026, startMonth: 11, asvLimit: 1400000,
-      otherIncome: num(state.otherIncome), priorInterest: { 2026: num(state.prior2026) }, reservePct: Math.min(50, Math.max(0, num(state.reserve))),
-      keyRateMax: { 2026: 16, 2027: num(state.key2027) } };
+    return { horizonMonths: state.horizon, startYear:+state.startPeriod.slice(0,4), startMonth:+state.startPeriod.slice(5), asvLimit: 1400000,
+      sameBase: num(state.sameBase), priorInterest: { [state.startPeriod.slice(0,4)]: num(state.prior2026) }, reservePct: Math.min(50, Math.max(0, num(state.reserve))),
+      keyRateMax: { 2026: 16, 2027: num(state.key2027), 2028: num(state.key2027), 2029: num(state.key2027) } };
   }
   const toHold = h => ({ bank: h.bank.trim() || '?', amount: num(h.amount), rate: num(h.rate), cap: !!h.cap, taxable: h.taxable !== false });
   const toOffer = o => ({ bank: o.bank.trim() || '?', name: o.name.trim() || 'счёт', rate: num(o.rate), term: num(o.term), maxAmount: num(o.maxAmount), cap: !!o.cap, taxable: o.taxable !== false });
@@ -92,6 +94,7 @@ ${fld('Предел суммы (пусто = без предела)', 'maxAmount
 
   function calc() {
     readTop(); persist();
+    if(!/^202[67]-(0[1-9]|1[0-2])$/.test(state.startPeriod)) { $('res').textContent='Выберите месяц 2026 или 2027 года.'; return; }
     const o = opts(), res = $('res');
     const holds = state.holds.map(toHold).filter(h => h.amount > 0);
     const offers = state.offers.map(toOffer).filter(x => x.rate >= 0 && state.offers.length);
@@ -118,7 +121,7 @@ ${det('Банки и защита АСВ', bankTable(ev))}${det('Налог по
       out.push('<p class="note">Чтобы получить раскладку, добавьте на шаге 3 предложения банков с их ставками.</p>');
     }
     res.innerHTML = `<div class="cols">${out.join('')}</div>${debtNote(bestNet)}
-<p class="src">Допущения: ставка не меняется на горизонте; вклады при окончании срока продлеваются на тех же условиях; необлагаемый доход 2026 - 160 000 ₽, 2027 - по введённой ставке; налог считается по году начисления.</p>`;
+<p class="src">Допущения: ставка не меняется на горизонте; вклады при окончании срока продлеваются на тех же условиях; необлагаемый доход 2026 - 160 000 ₽, с 2027 года - по введённому сценарию; налог считается по году начисления.</p>`;
   }
 
   // ---- события ----
@@ -146,6 +149,7 @@ ${det('Банки и защита АСВ', bankTable(ev))}${det('Налог по
     const b = blank(), r = Object.assign(b, s || {});
     r.holds = (Array.isArray(r.holds) ? r.holds : []).map((h, i) => Object.assign({ id: i + 1, bank: '', amount: '', rate: '', cap: false, taxable: true }, h));
     r.offers = (Array.isArray(r.offers) ? r.offers : []).map((o, i) => Object.assign({ id: 1000 + i, bank: '', name: '', rate: '', term: 0, maxAmount: '', cap: false, taxable: true }, o));
+    if (!s?.startPeriod && s?.prior2026) r.startPeriod='2026-11';
     return r;
   }
   function init() { seq = Math.max(1, ...state.holds.map(x => +x.id || 0), ...state.offers.map(x => +x.id || 0)) + 1; bindTop(); renderLists(); calc(); }

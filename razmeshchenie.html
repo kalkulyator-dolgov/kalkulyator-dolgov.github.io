@@ -91,13 +91,13 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:5px 5px;b
 <div class="grid">
 <label class="fld">Новые деньги к размещению<span class="box"><input id="newMoney" type="number" min="0" step="10000" inputmode="decimal" placeholder="0"><span class="unit">₽</span></span></label>
 <label class="fld">Нужно в любой момент<span class="box"><input id="liquid" type="number" min="0" step="10000" inputmode="decimal" placeholder="300 000"><span class="unit">₽</span></span></label>
-<label class="fld">Горизонт<span class="box"><select id="horizon"><option value="6">6 месяцев</option><option value="12" selected>12 месяцев</option><option value="14">14 мес. (до конца 2027)</option><option value="24">24 месяца</option></select></span></label>
-<label class="fld">Проценты, уже полученные в 2026<span class="box"><input id="prior2026" type="number" min="0" step="1000" inputmode="decimal" placeholder="0"><span class="unit">₽</span></span></label>
-<label class="fld">Прочие доходы в год<span class="box"><input id="otherIncome" type="number" min="0" step="10000" inputmode="decimal" placeholder="0"><span class="unit">₽</span></span></label>
-<label class="fld">Макс. ключевая 2027 (допущение)<span class="box"><input id="key2027" type="number" min="0" step="0.5" inputmode="decimal" value="15"><span class="unit">%</span></span></label>
+<label class="fld">Первый месяц расчёта<span class="box"><input id="startPeriod" type="month" min="2026-01" max="2027-12"></span></label><label class="fld">Горизонт<span class="box"><select id="horizon"><option value="6">6 месяцев</option><option value="12" selected>12 месяцев</option><option value="14">14 месяцев</option><option value="24">24 месяца</option></select></span></label>
+<label class="fld">Проценты до начала расчёта в выбранном году<span class="box"><input id="prior2026" type="number" min="0" step="1000" inputmode="decimal" placeholder="0"><span class="unit">₽</span></span></label>
+<label class="fld">Другие базы по п. 6 ст. 210 НК РФ за год, без зарплаты<span class="box"><input id="otherIncome" type="number" min="0" step="10000" inputmode="decimal" placeholder="0"><span class="unit">₽</span></span></label>
+<label class="fld">Макс. ставка на первое число месяца с 2027 года (сценарий)<span class="box"><input id="key2027" type="number" min="0" step="0.5" inputmode="decimal" value="15"><span class="unit">%</span></span></label>
 <label class="fld">Запас под лимитом АСВ<span class="box"><input id="reserve" type="number" min="0" max="50" step="1" inputmode="decimal" value="0"><span class="unit">%</span></span></label>
 </div>
-<p class="note" style="margin-top:8px">Лимит АСВ - 1 400 000 ₽ на человека в одном банке, проценты входят в сумму. Необлагаемый доход 2026 года - 1 млн ₽ x 16% = 160 000 ₽. Для 2027 ставка неизвестна - это допущение.</p>
+<p class="note" style="margin-top:8px">Лимит АСВ - 1 400 000 ₽ на человека в одном банке, проценты входят в сумму. Необлагаемый доход 2026 года - 1 млн ₽ x 16% = 160 000 ₽. Для каждого года с 2027 используется введённое предположение. Для резидента РФ проценты считаются отдельно от зарплаты по ставкам 13% и 15%. <a href="https://www.nalog.gov.ru/rn28/news/activities_fts/16653583/">Разъяснение ФНС</a>.</p>
 </div>
 </details>
 
@@ -147,7 +147,7 @@ table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:5px 5px;b
 
 <div class="pane" id="result"><div id="res"></div></div>
 </main>
-<script src="placement-engine.js"></script>
-<script src="placement-app.js"></script>
+<script src="placement-engine.js?v=20261230"></script>
+<script src="placement-app.js?v=20261230"></script>
 </body>
 </html>

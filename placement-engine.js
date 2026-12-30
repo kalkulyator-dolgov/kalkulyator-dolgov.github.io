@@ -16,13 +16,13 @@
     horizonMonths: 12,
     startYear: 2026,
     startMonth: 11,          // месяц старта (1-12)
-    otherIncome: 0,          // прочие доходы в год (зарплата и др.), влияют на ступень 13% / 15%
-    keyRateMax: { 2026: 16, 2027: 15 }, // макс. ключевая ставка, %: 2026 известна, 2027 - допущение
+    sameBase: 0, // иные базы п. 6 ст. 210 НК РФ, без зарплаты
+    keyRateMax: { 2026: 16, 2027: 15, 2028: 15, 2029: 15 }, // макс. ключевая ставка, %: 2026 известна, 2027 - допущение
     reservePct: 0,           // запас под лимитом АСВ, % от лимита
   };
 
-  // Прогрессивная шкала НДФЛ (с 2025). Подтверждены ФНС только 13% / 15%; верхние ступени - по закону, вклады их почти не затрагивают.
-  const SCALE = [[2400000, 0.13], [5000000, 0.15], [20000000, 0.18], [50000000, 0.20], [Infinity, 0.22]];
+  // Пункт 1.1 ст. 224, п. 6 ст. 210 НК РФ. База по зарплате не входит.
+  const SCALE = [[2400000, 0.13], [Infinity, 0.15]];
 
   function incomeTax(base) {
     let tax = 0, prev = 0;
@@ -43,7 +43,7 @@
   function interestTax(interest, year, opts) {
     const free = taxFree(year, opts);
     const taxable = Math.max(0, interest - free);
-    const other = +opts.otherIncome || 0;
+    const other = Math.max(0,+opts.sameBase || 0);
     return { interest, free, taxable, tax: incomeTax(other + taxable) - incomeTax(other) };
   }
 
