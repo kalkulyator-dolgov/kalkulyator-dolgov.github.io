@@ -1,5 +1,5 @@
 {
-"updated": "2026-12-30T11:49Z",
+"updated": "2026-12-31T12:15Z",
 "source": "sravni.ru",
 "amount": 1000000,
 "count": 321,
@@ -19,7 +19,7 @@
 "name": "Срочный",
 "kind": "deposit",
 "term": 24,
-"rate": 15.98,
+"rate": 15.96,
 "cap": true,
 "online": true,
 "flex": false
@@ -158,30 +158,10 @@
 "bank": "Московский Кредитный Банк",
 "name": "МКБ. Перспектива",
 "kind": "deposit",
-"term": 3,
-"rate": 15.0,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Московский Кредитный Банк",
-"name": "МКБ. Перспектива",
-"kind": "deposit",
-"term": 6,
-"rate": 15.0,
-"cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Московский Кредитный Банк",
-"name": "МКБ. Перспектива",
-"kind": "deposit",
 "term": 12,
 "rate": 15.0,
 "cap": false,
-"online": true,
+"online": false,
 "flex": false
 },
 {
@@ -191,7 +171,7 @@
 "term": 24,
 "rate": 15.0,
 "cap": false,
-"online": true,
+"online": false,
 "flex": false
 },
 {
@@ -249,7 +229,7 @@
 "name": "СмартВклад",
 "kind": "deposit",
 "term": 24,
-"rate": 14.73,
+"rate": 14.71,
 "cap": true,
 "online": true,
 "flex": true
@@ -289,7 +269,7 @@
 "name": "Старт",
 "kind": "deposit",
 "term": 6,
-"rate": 14.6,
+"rate": 14.52,
 "cap": true,
 "online": true,
 "flex": false
@@ -301,16 +281,6 @@
 "term": 3,
 "rate": 14.51,
 "cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "ТКБ Банк",
-"name": "Новые деньги",
-"kind": "deposit",
-"term": 6,
-"rate": 14.51,
-"cap": true,
 "online": true,
 "flex": false
 },
@@ -345,11 +315,11 @@
 "flex": true
 },
 {
-"bank": "Ozon Банк",
-"name": "Срочный",
+"bank": "ТКБ Банк",
+"name": "Новые деньги",
 "kind": "deposit",
-"term": 12,
-"rate": 14.42,
+"term": 6,
+"rate": 14.43,
 "cap": true,
 "online": true,
 "flex": false
@@ -435,6 +405,16 @@
 "flex": false
 },
 {
+"bank": "Ozon Банк",
+"name": "Срочный",
+"kind": "deposit",
+"term": 12,
+"rate": 14.38,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
 "bank": "Банк ПСБ",
 "name": "Мой доход",
 "kind": "deposit",
@@ -473,16 +453,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "ТКБ Банк",
-"name": "Хит",
-"kind": "deposit",
-"term": 6,
-"rate": 14.26,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "Газпромбанк",
@@ -533,6 +503,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "ТКБ Банк",
+"name": "Хит",
+"kind": "deposit",
+"term": 6,
+"rate": 14.17,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "Локо-Банк",
@@ -629,7 +609,7 @@
 "name": "Срочный",
 "kind": "deposit",
 "term": 3,
-"rate": 14.01,
+"rate": 14.02,
 "cap": true,
 "online": true,
 "flex": false
@@ -745,6 +725,26 @@
 "flex": true
 },
 {
+"bank": "Московский Кредитный Банк",
+"name": "МКБ. Перспектива",
+"kind": "deposit",
+"term": 3,
+"rate": 14.0,
+"cap": false,
+"online": false,
+"flex": false
+},
+{
+"bank": "Московский Кредитный Банк",
+"name": "МКБ. Перспектива",
+"kind": "deposit",
+"term": 6,
+"rate": 14.0,
+"cap": false,
+"online": false,
+"flex": false
+},
+{
 "bank": "Россельхозбанк",
 "name": "Мой счет",
 "kind": "accumulative",
@@ -853,6 +853,16 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 12,
+"rate": 13.97,
+"cap": true,
+"online": true,
+"flex": true
 },
 {
 "bank": "Альфа-Банк",
@@ -1043,16 +1053,6 @@
 "cap": false,
 "online": true,
 "flex": false
-},
-{
-"bank": "Т-Банк",
-"name": "СмартВклад",
-"kind": "deposit",
-"term": 12,
-"rate": 13.73,
-"cap": true,
-"online": true,
-"flex": true
 },
 {
 "bank": "Банк Уралсиб",
@@ -1385,6 +1385,16 @@
 "flex": false
 },
 {
+"bank": "Фора-Банк",
+"name": "Фаворит",
+"kind": "deposit",
+"term": 6,
+"rate": 13.32,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
 "bank": "Альфа-Банк",
 "name": "Альфа-Вклад",
 "kind": "deposit",
@@ -1399,16 +1409,6 @@
 "name": "Альфа-Вклад",
 "kind": "deposit",
 "term": 12,
-"rate": 13.31,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
-"bank": "Фора-Банк",
-"name": "Фаворит",
-"kind": "deposit",
-"term": 6,
 "rate": 13.31,
 "cap": true,
 "online": true,
@@ -1515,16 +1515,6 @@
 "flex": true
 },
 {
-"bank": "Т-Банк",
-"name": "СмартВклад",
-"kind": "deposit",
-"term": 6,
-"rate": 13.21,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Ак Барс Банк",
 "name": "Времена года",
 "kind": "deposit",
@@ -1585,6 +1575,16 @@
 "flex": true
 },
 {
+"bank": "Т-Банк",
+"name": "СмартВклад",
+"kind": "deposit",
+"term": 6,
+"rate": 13.15,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Фора-Банк",
 "name": "Сберегательный ",
 "kind": "deposit",
@@ -1621,16 +1621,6 @@
 "term": 12,
 "rate": 13.1,
 "cap": false,
-"online": true,
-"flex": false
-},
-{
-"bank": "Цифра банк",
-"name": "Цифра вклад",
-"kind": "deposit",
-"term": 6,
-"rate": 13.04,
-"cap": true,
 "online": true,
 "flex": false
 },
@@ -1696,26 +1686,6 @@
 },
 {
 "bank": "Фора-Банк",
-"name": "Фора-Хит",
-"kind": "deposit",
-"term": 3,
-"rate": 13.0,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
-"name": "Пенсионный",
-"kind": "deposit",
-"term": 3,
-"rate": 13.0,
-"cap": true,
-"online": false,
-"flex": true
-},
-{
-"bank": "Фора-Банк",
 "name": "Рантье",
 "kind": "deposit",
 "term": 6,
@@ -1732,6 +1702,16 @@
 "rate": 13.0,
 "cap": false,
 "online": false,
+"flex": false
+},
+{
+"bank": "Цифра банк",
+"name": "Цифра вклад",
+"kind": "deposit",
+"term": 6,
+"rate": 12.96,
+"cap": true,
+"online": true,
 "flex": false
 },
 {
@@ -1773,6 +1753,26 @@
 "cap": false,
 "online": true,
 "flex": false
+},
+{
+"bank": "Фора-Банк",
+"name": "Фора-Хит",
+"kind": "deposit",
+"term": 3,
+"rate": 12.88,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Фора-Банк",
+"name": "Пенсионный",
+"kind": "deposit",
+"term": 3,
+"rate": 12.88,
+"cap": true,
+"online": false,
+"flex": true
 },
 {
 "bank": "Ак Барс Банк",
@@ -1989,17 +1989,7 @@
 "name": "Цифра вклад",
 "kind": "deposit",
 "term": 12,
-"rate": 12.6,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
-"bank": "Русский стандарт",
-"name": "Ежемесячный доход",
-"kind": "deposit",
-"term": 6,
-"rate": 12.51,
+"rate": 12.57,
 "cap": true,
 "online": true,
 "flex": false
@@ -2125,6 +2115,16 @@
 "flex": true
 },
 {
+"bank": "Русский стандарт",
+"name": "Ежемесячный доход",
+"kind": "deposit",
+"term": 3,
+"rate": 12.49,
+"cap": true,
+"online": true,
+"flex": false
+},
+{
 "bank": "Т-Банк",
 "name": "СмартВклад",
 "kind": "deposit",
@@ -2133,6 +2133,16 @@
 "cap": true,
 "online": true,
 "flex": true
+},
+{
+"bank": "Русский стандарт",
+"name": "Ежемесячный доход",
+"kind": "deposit",
+"term": 6,
+"rate": 12.44,
+"cap": true,
+"online": true,
+"flex": false
 },
 {
 "bank": "Кредит Европа Банк (Россия)",
@@ -2223,16 +2233,6 @@
 "cap": false,
 "online": true,
 "flex": true
-},
-{
-"bank": "Русский стандарт",
-"name": "Ежемесячный доход",
-"kind": "deposit",
-"term": 3,
-"rate": 12.28,
-"cap": true,
-"online": true,
-"flex": false
 },
 {
 "bank": "Инго Банк",
@@ -2405,16 +2405,6 @@
 "flex": true
 },
 {
-"bank": "Банк ПСБ",
-"name": "Моя копилка",
-"kind": "deposit",
-"term": 6,
-"rate": 11.92,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Кредит Европа Банк (Россия)",
 "name": "Срочный",
 "kind": "deposit",
@@ -2430,6 +2420,16 @@
 "kind": "deposit",
 "term": 6,
 "rate": 11.89,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Банк ПСБ",
+"name": "Моя копилка",
+"kind": "deposit",
+"term": 6,
+"rate": 11.85,
 "cap": true,
 "online": true,
 "flex": true
@@ -2505,26 +2505,6 @@
 "flex": false
 },
 {
-"bank": "НОВИКОМ",
-"name": "Рост",
-"kind": "deposit",
-"term": 6,
-"rate": 11.46,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "Банк ПСБ",
-"name": "Мои возможности",
-"kind": "deposit",
-"term": 6,
-"rate": 11.4,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
 "bank": "Газпромбанк",
 "name": "ГПБ-вклад",
 "kind": "deposit",
@@ -2545,11 +2525,31 @@
 "flex": false
 },
 {
+"bank": "НОВИКОМ",
+"name": "Рост",
+"kind": "deposit",
+"term": 6,
+"rate": 11.4,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Финам",
 "name": "Ваши правила",
 "kind": "deposit",
 "term": 12,
 "rate": 11.4,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
+"bank": "Банк ПСБ",
+"name": "Мои возможности",
+"kind": "deposit",
+"term": 6,
+"rate": 11.33,
 "cap": true,
 "online": true,
 "flex": true
@@ -2689,7 +2689,7 @@
 "name": "Комфорт молодежный онлайн",
 "kind": "deposit",
 "term": 6,
-"rate": 10.88,
+"rate": 10.82,
 "cap": true,
 "online": true,
 "flex": true
@@ -2709,7 +2709,7 @@
 "name": "Рост",
 "kind": "deposit",
 "term": 12,
-"rate": 10.63,
+"rate": 10.6,
 "cap": true,
 "online": true,
 "flex": true
@@ -2775,16 +2775,6 @@
 "flex": true
 },
 {
-"bank": "Русский стандарт",
-"name": "Ежемесячный доход",
-"kind": "deposit",
-"term": 12,
-"rate": 10.41,
-"cap": true,
-"online": true,
-"flex": false
-},
-{
 "bank": "Кредит Европа Банк (Россия)",
 "name": "Срочный",
 "kind": "deposit",
@@ -2805,14 +2795,14 @@
 "flex": true
 },
 {
-"bank": "НОВИКОМ",
-"name": "Комфорт",
+"bank": "Русский стандарт",
+"name": "Ежемесячный доход",
 "kind": "deposit",
-"term": 6,
-"rate": 10.36,
+"term": 12,
+"rate": 10.38,
 "cap": true,
 "online": true,
-"flex": true
+"flex": false
 },
 {
 "bank": "Локо-Банк",
@@ -2825,11 +2815,21 @@
 "flex": false
 },
 {
+"bank": "НОВИКОМ",
+"name": "Комфорт",
+"kind": "deposit",
+"term": 6,
+"rate": 10.3,
+"cap": true,
+"online": true,
+"flex": true
+},
+{
 "bank": "Цифра банк",
 "name": "Цифра вклад",
 "kind": "deposit",
 "term": 24,
-"rate": 10.28,
+"rate": 10.27,
 "cap": true,
 "online": true,
 "flex": false
@@ -3159,7 +3159,7 @@
 "name": "Фаворит",
 "kind": "deposit",
 "term": 12,
-"rate": 7.93,
+"rate": 7.9,
 "cap": true,
 "online": true,
 "flex": false
@@ -3179,7 +3179,7 @@
 "name": "Фора-Хит",
 "kind": "deposit",
 "term": 12,
-"rate": 7.72,
+"rate": 7.7,
 "cap": true,
 "online": true,
 "flex": true
@@ -3189,7 +3189,7 @@
 "name": "Пенсионный",
 "kind": "deposit",
 "term": 12,
-"rate": 7.72,
+"rate": 7.7,
 "cap": true,
 "online": false,
 "flex": true
