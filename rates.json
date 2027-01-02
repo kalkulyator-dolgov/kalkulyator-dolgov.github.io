@@ -1,15 +1,15 @@
 {
-"updated": "2027-01-01T12:44Z",
+"updated": "2027-01-02T11:25Z",
 "source": "sravni.ru",
 "amount": 1000000,
-"count": 321,
+"count": 320,
 "offers": [
 {
 "bank": "Ozon Банк",
 "name": "Срочный",
 "kind": "deposit",
 "term": 24,
-"rate": 16.0,
+"rate": 16.01,
 "cap": true,
 "online": true,
 "flex": false
@@ -2096,16 +2096,6 @@
 },
 {
 "bank": "Сбербанк",
-"name": "Пенсионный старт",
-"kind": "accumulative",
-"term": 0,
-"rate": 12.5,
-"cap": true,
-"online": true,
-"flex": true
-},
-{
-"bank": "Сбербанк",
 "name": "СберВклад Молодёжный",
 "kind": "deposit",
 "term": 3,
@@ -2829,7 +2819,7 @@
 "name": "Цифра вклад",
 "kind": "deposit",
 "term": 24,
-"rate": 10.29,
+"rate": 10.3,
 "cap": true,
 "online": true,
 "flex": false
